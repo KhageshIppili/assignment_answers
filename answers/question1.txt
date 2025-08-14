@@ -1,0 +1,23 @@
+ANSWERS : 
+
+Question 01 
+var - used to declare variables, but outdated, it can be re declared.
+let - used to declare variables and is preferred for variables that can change, modern use.
+const - used to declare variables that shouldn't change.
+
+Question 02
+javascript has 8 primary data types. 
+they are : 
+1.string
+2.number
+3.bigint
+4.boolean
+5.undefined
+6.null
+7.symbol
+8.object
+
+Question 03
+var - outdated, only upto function, can't refer the variables outside the function scope
+let - modern, valid inside the block, so variables can be referred inside the same block
+const - variables cant change their value after declaration and block scoped
